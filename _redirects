@@ -1,0 +1,17 @@
+# Netlify 301 Redirects - SEO/AEO/GEO Consolidation
+# Off-topic articles (outside outbound & rafting niche)
+/faktor-penentu-harga-meja-kantor.html / 301
+/jenis-meja-kantor-minimalis-startup.html / 301
+/properti-kantor-startup-solusi-meja-kerja.html / 301
+
+# Cannibalization / duplicate intent consolidation
+/game-outbound-10-menit.html /game-outbound-10-menit-7-pilihan.html 301
+/games-outbound-jumlah-peserta-dan-durasi.html /games-outbound-berdasarkan-jumlah-peserta-dan-durasi.html 301
+/gathering-per-departemen-vs-all-in-sekantor.html /gathering-per-departemen-vs-sekantor-lebih-efektif.html 301
+/outbound-skala-kecil-kantor-untuk-hr.html /outbound-skala-kecil-kantor-lebih-gampang-diatur-hr.html 301
+/estimasi-biaya-gathering-instansi-pemerintah-malang.html /biaya-gathering-instansi-pemerintah-malang.html 301
+/cara-memilih-penyelenggara-gathering-dinas-malang.html /penyelenggara-gathering-dinas-malang.html 301
+/ide-kegiatan-family-gathering-malang.html /ide-family-gathering-malang.html 301
+/jasa-outbound-malang-yang-disediakan-vendor.html /jasa-outbound-malang-panduan-memilih-vendor.html 301
+/manfaat-gathering-outbound-komunitas-hobi.html /outbound-gathering-komunitas-hobi.html 301
+/5-tips-sukses-mengadakan-corporate-gathering.html /tips-sukses-corporate-gathering-berkesan.html 301
